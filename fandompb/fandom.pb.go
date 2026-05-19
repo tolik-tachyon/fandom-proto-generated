@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        v3.21.12
-// source: fandom/fandom.proto
+// source: fandom.proto
 
 package fandom
 
@@ -37,7 +37,7 @@ type Fandom struct {
 
 func (x *Fandom) Reset() {
 	*x = Fandom{}
-	mi := &file_fandom_fandom_proto_msgTypes[0]
+	mi := &file_fandom_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -49,7 +49,7 @@ func (x *Fandom) String() string {
 func (*Fandom) ProtoMessage() {}
 
 func (x *Fandom) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[0]
+	mi := &file_fandom_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -62,7 +62,7 @@ func (x *Fandom) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Fandom.ProtoReflect.Descriptor instead.
 func (*Fandom) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{0}
+	return file_fandom_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Fandom) GetId() string {
@@ -128,7 +128,7 @@ type Thread struct {
 
 func (x *Thread) Reset() {
 	*x = Thread{}
-	mi := &file_fandom_fandom_proto_msgTypes[1]
+	mi := &file_fandom_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -140,7 +140,7 @@ func (x *Thread) String() string {
 func (*Thread) ProtoMessage() {}
 
 func (x *Thread) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[1]
+	mi := &file_fandom_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -153,7 +153,7 @@ func (x *Thread) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Thread.ProtoReflect.Descriptor instead.
 func (*Thread) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{1}
+	return file_fandom_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *Thread) GetId() string {
@@ -211,7 +211,7 @@ type Message struct {
 
 func (x *Message) Reset() {
 	*x = Message{}
-	mi := &file_fandom_fandom_proto_msgTypes[2]
+	mi := &file_fandom_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -223,7 +223,7 @@ func (x *Message) String() string {
 func (*Message) ProtoMessage() {}
 
 func (x *Message) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[2]
+	mi := &file_fandom_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -236,7 +236,7 @@ func (x *Message) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Message.ProtoReflect.Descriptor instead.
 func (*Message) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{2}
+	return file_fandom_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *Message) GetId() string {
@@ -288,7 +288,7 @@ type Group struct {
 
 func (x *Group) Reset() {
 	*x = Group{}
-	mi := &file_fandom_fandom_proto_msgTypes[3]
+	mi := &file_fandom_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -300,7 +300,7 @@ func (x *Group) String() string {
 func (*Group) ProtoMessage() {}
 
 func (x *Group) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[3]
+	mi := &file_fandom_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -313,7 +313,7 @@ func (x *Group) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Group.ProtoReflect.Descriptor instead.
 func (*Group) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{3}
+	return file_fandom_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *Group) GetId() string {
@@ -370,7 +370,7 @@ type GroupMember struct {
 
 func (x *GroupMember) Reset() {
 	*x = GroupMember{}
-	mi := &file_fandom_fandom_proto_msgTypes[4]
+	mi := &file_fandom_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -382,7 +382,7 @@ func (x *GroupMember) String() string {
 func (*GroupMember) ProtoMessage() {}
 
 func (x *GroupMember) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[4]
+	mi := &file_fandom_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -395,7 +395,7 @@ func (x *GroupMember) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GroupMember.ProtoReflect.Descriptor instead.
 func (*GroupMember) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{4}
+	return file_fandom_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *GroupMember) GetGroupId() string {
@@ -438,7 +438,7 @@ type CreateFandomRequest struct {
 
 func (x *CreateFandomRequest) Reset() {
 	*x = CreateFandomRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[5]
+	mi := &file_fandom_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -450,7 +450,7 @@ func (x *CreateFandomRequest) String() string {
 func (*CreateFandomRequest) ProtoMessage() {}
 
 func (x *CreateFandomRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[5]
+	mi := &file_fandom_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -463,7 +463,7 @@ func (x *CreateFandomRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateFandomRequest.ProtoReflect.Descriptor instead.
 func (*CreateFandomRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{5}
+	return file_fandom_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *CreateFandomRequest) GetName() string {
@@ -503,7 +503,7 @@ type CreateFandomResponse struct {
 
 func (x *CreateFandomResponse) Reset() {
 	*x = CreateFandomResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[6]
+	mi := &file_fandom_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -515,7 +515,7 @@ func (x *CreateFandomResponse) String() string {
 func (*CreateFandomResponse) ProtoMessage() {}
 
 func (x *CreateFandomResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[6]
+	mi := &file_fandom_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -528,7 +528,7 @@ func (x *CreateFandomResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateFandomResponse.ProtoReflect.Descriptor instead.
 func (*CreateFandomResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{6}
+	return file_fandom_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *CreateFandomResponse) GetFandom() *Fandom {
@@ -547,7 +547,7 @@ type GetFandomRequest struct {
 
 func (x *GetFandomRequest) Reset() {
 	*x = GetFandomRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[7]
+	mi := &file_fandom_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -559,7 +559,7 @@ func (x *GetFandomRequest) String() string {
 func (*GetFandomRequest) ProtoMessage() {}
 
 func (x *GetFandomRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[7]
+	mi := &file_fandom_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -572,7 +572,7 @@ func (x *GetFandomRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetFandomRequest.ProtoReflect.Descriptor instead.
 func (*GetFandomRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{7}
+	return file_fandom_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *GetFandomRequest) GetId() string {
@@ -591,7 +591,7 @@ type GetFandomResponse struct {
 
 func (x *GetFandomResponse) Reset() {
 	*x = GetFandomResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[8]
+	mi := &file_fandom_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -603,7 +603,7 @@ func (x *GetFandomResponse) String() string {
 func (*GetFandomResponse) ProtoMessage() {}
 
 func (x *GetFandomResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[8]
+	mi := &file_fandom_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -616,7 +616,7 @@ func (x *GetFandomResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetFandomResponse.ProtoReflect.Descriptor instead.
 func (*GetFandomResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{8}
+	return file_fandom_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *GetFandomResponse) GetFandom() *Fandom {
@@ -636,7 +636,7 @@ type ListFandomsRequest struct {
 
 func (x *ListFandomsRequest) Reset() {
 	*x = ListFandomsRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[9]
+	mi := &file_fandom_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -648,7 +648,7 @@ func (x *ListFandomsRequest) String() string {
 func (*ListFandomsRequest) ProtoMessage() {}
 
 func (x *ListFandomsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[9]
+	mi := &file_fandom_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -661,7 +661,7 @@ func (x *ListFandomsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListFandomsRequest.ProtoReflect.Descriptor instead.
 func (*ListFandomsRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{9}
+	return file_fandom_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListFandomsRequest) GetPage() int32 {
@@ -688,7 +688,7 @@ type ListFandomsResponse struct {
 
 func (x *ListFandomsResponse) Reset() {
 	*x = ListFandomsResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[10]
+	mi := &file_fandom_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -700,7 +700,7 @@ func (x *ListFandomsResponse) String() string {
 func (*ListFandomsResponse) ProtoMessage() {}
 
 func (x *ListFandomsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[10]
+	mi := &file_fandom_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -713,7 +713,7 @@ func (x *ListFandomsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListFandomsResponse.ProtoReflect.Descriptor instead.
 func (*ListFandomsResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{10}
+	return file_fandom_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *ListFandomsResponse) GetFandoms() []*Fandom {
@@ -742,7 +742,7 @@ type UpdateFandomRequest struct {
 
 func (x *UpdateFandomRequest) Reset() {
 	*x = UpdateFandomRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[11]
+	mi := &file_fandom_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -754,7 +754,7 @@ func (x *UpdateFandomRequest) String() string {
 func (*UpdateFandomRequest) ProtoMessage() {}
 
 func (x *UpdateFandomRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[11]
+	mi := &file_fandom_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -767,7 +767,7 @@ func (x *UpdateFandomRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateFandomRequest.ProtoReflect.Descriptor instead.
 func (*UpdateFandomRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{11}
+	return file_fandom_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *UpdateFandomRequest) GetId() string {
@@ -807,7 +807,7 @@ type UpdateFandomResponse struct {
 
 func (x *UpdateFandomResponse) Reset() {
 	*x = UpdateFandomResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[12]
+	mi := &file_fandom_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -819,7 +819,7 @@ func (x *UpdateFandomResponse) String() string {
 func (*UpdateFandomResponse) ProtoMessage() {}
 
 func (x *UpdateFandomResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[12]
+	mi := &file_fandom_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -832,7 +832,7 @@ func (x *UpdateFandomResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateFandomResponse.ProtoReflect.Descriptor instead.
 func (*UpdateFandomResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{12}
+	return file_fandom_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *UpdateFandomResponse) GetFandom() *Fandom {
@@ -851,7 +851,7 @@ type DeleteFandomRequest struct {
 
 func (x *DeleteFandomRequest) Reset() {
 	*x = DeleteFandomRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[13]
+	mi := &file_fandom_proto_msgTypes[13]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -863,7 +863,7 @@ func (x *DeleteFandomRequest) String() string {
 func (*DeleteFandomRequest) ProtoMessage() {}
 
 func (x *DeleteFandomRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[13]
+	mi := &file_fandom_proto_msgTypes[13]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -876,7 +876,7 @@ func (x *DeleteFandomRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteFandomRequest.ProtoReflect.Descriptor instead.
 func (*DeleteFandomRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{13}
+	return file_fandom_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *DeleteFandomRequest) GetId() string {
@@ -895,7 +895,7 @@ type DeleteFandomResponse struct {
 
 func (x *DeleteFandomResponse) Reset() {
 	*x = DeleteFandomResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[14]
+	mi := &file_fandom_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -907,7 +907,7 @@ func (x *DeleteFandomResponse) String() string {
 func (*DeleteFandomResponse) ProtoMessage() {}
 
 func (x *DeleteFandomResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[14]
+	mi := &file_fandom_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -920,7 +920,7 @@ func (x *DeleteFandomResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteFandomResponse.ProtoReflect.Descriptor instead.
 func (*DeleteFandomResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{14}
+	return file_fandom_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *DeleteFandomResponse) GetSuccess() bool {
@@ -941,7 +941,7 @@ type CreateThreadRequest struct {
 
 func (x *CreateThreadRequest) Reset() {
 	*x = CreateThreadRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[15]
+	mi := &file_fandom_proto_msgTypes[15]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -953,7 +953,7 @@ func (x *CreateThreadRequest) String() string {
 func (*CreateThreadRequest) ProtoMessage() {}
 
 func (x *CreateThreadRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[15]
+	mi := &file_fandom_proto_msgTypes[15]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -966,7 +966,7 @@ func (x *CreateThreadRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateThreadRequest.ProtoReflect.Descriptor instead.
 func (*CreateThreadRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{15}
+	return file_fandom_proto_rawDescGZIP(), []int{15}
 }
 
 func (x *CreateThreadRequest) GetFandomId() string {
@@ -999,7 +999,7 @@ type CreateThreadResponse struct {
 
 func (x *CreateThreadResponse) Reset() {
 	*x = CreateThreadResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[16]
+	mi := &file_fandom_proto_msgTypes[16]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1011,7 +1011,7 @@ func (x *CreateThreadResponse) String() string {
 func (*CreateThreadResponse) ProtoMessage() {}
 
 func (x *CreateThreadResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[16]
+	mi := &file_fandom_proto_msgTypes[16]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1024,7 +1024,7 @@ func (x *CreateThreadResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateThreadResponse.ProtoReflect.Descriptor instead.
 func (*CreateThreadResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{16}
+	return file_fandom_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *CreateThreadResponse) GetThread() *Thread {
@@ -1043,7 +1043,7 @@ type GetThreadRequest struct {
 
 func (x *GetThreadRequest) Reset() {
 	*x = GetThreadRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[17]
+	mi := &file_fandom_proto_msgTypes[17]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1055,7 +1055,7 @@ func (x *GetThreadRequest) String() string {
 func (*GetThreadRequest) ProtoMessage() {}
 
 func (x *GetThreadRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[17]
+	mi := &file_fandom_proto_msgTypes[17]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1068,7 +1068,7 @@ func (x *GetThreadRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetThreadRequest.ProtoReflect.Descriptor instead.
 func (*GetThreadRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{17}
+	return file_fandom_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *GetThreadRequest) GetId() string {
@@ -1087,7 +1087,7 @@ type GetThreadResponse struct {
 
 func (x *GetThreadResponse) Reset() {
 	*x = GetThreadResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[18]
+	mi := &file_fandom_proto_msgTypes[18]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1099,7 +1099,7 @@ func (x *GetThreadResponse) String() string {
 func (*GetThreadResponse) ProtoMessage() {}
 
 func (x *GetThreadResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[18]
+	mi := &file_fandom_proto_msgTypes[18]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1112,7 +1112,7 @@ func (x *GetThreadResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetThreadResponse.ProtoReflect.Descriptor instead.
 func (*GetThreadResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{18}
+	return file_fandom_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *GetThreadResponse) GetThread() *Thread {
@@ -1133,7 +1133,7 @@ type ListThreadsRequest struct {
 
 func (x *ListThreadsRequest) Reset() {
 	*x = ListThreadsRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[19]
+	mi := &file_fandom_proto_msgTypes[19]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1145,7 +1145,7 @@ func (x *ListThreadsRequest) String() string {
 func (*ListThreadsRequest) ProtoMessage() {}
 
 func (x *ListThreadsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[19]
+	mi := &file_fandom_proto_msgTypes[19]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1158,7 +1158,7 @@ func (x *ListThreadsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListThreadsRequest.ProtoReflect.Descriptor instead.
 func (*ListThreadsRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{19}
+	return file_fandom_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *ListThreadsRequest) GetFandomId() string {
@@ -1192,7 +1192,7 @@ type ListThreadsResponse struct {
 
 func (x *ListThreadsResponse) Reset() {
 	*x = ListThreadsResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[20]
+	mi := &file_fandom_proto_msgTypes[20]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1204,7 +1204,7 @@ func (x *ListThreadsResponse) String() string {
 func (*ListThreadsResponse) ProtoMessage() {}
 
 func (x *ListThreadsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[20]
+	mi := &file_fandom_proto_msgTypes[20]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1217,7 +1217,7 @@ func (x *ListThreadsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListThreadsResponse.ProtoReflect.Descriptor instead.
 func (*ListThreadsResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{20}
+	return file_fandom_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *ListThreadsResponse) GetThreads() []*Thread {
@@ -1244,7 +1244,7 @@ type PinThreadRequest struct {
 
 func (x *PinThreadRequest) Reset() {
 	*x = PinThreadRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[21]
+	mi := &file_fandom_proto_msgTypes[21]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1256,7 +1256,7 @@ func (x *PinThreadRequest) String() string {
 func (*PinThreadRequest) ProtoMessage() {}
 
 func (x *PinThreadRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[21]
+	mi := &file_fandom_proto_msgTypes[21]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1269,7 +1269,7 @@ func (x *PinThreadRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PinThreadRequest.ProtoReflect.Descriptor instead.
 func (*PinThreadRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{21}
+	return file_fandom_proto_rawDescGZIP(), []int{21}
 }
 
 func (x *PinThreadRequest) GetId() string {
@@ -1295,7 +1295,7 @@ type PinThreadResponse struct {
 
 func (x *PinThreadResponse) Reset() {
 	*x = PinThreadResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[22]
+	mi := &file_fandom_proto_msgTypes[22]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1307,7 +1307,7 @@ func (x *PinThreadResponse) String() string {
 func (*PinThreadResponse) ProtoMessage() {}
 
 func (x *PinThreadResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[22]
+	mi := &file_fandom_proto_msgTypes[22]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1320,7 +1320,7 @@ func (x *PinThreadResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PinThreadResponse.ProtoReflect.Descriptor instead.
 func (*PinThreadResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{22}
+	return file_fandom_proto_rawDescGZIP(), []int{22}
 }
 
 func (x *PinThreadResponse) GetThread() *Thread {
@@ -1339,7 +1339,7 @@ type DeleteThreadRequest struct {
 
 func (x *DeleteThreadRequest) Reset() {
 	*x = DeleteThreadRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[23]
+	mi := &file_fandom_proto_msgTypes[23]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1351,7 +1351,7 @@ func (x *DeleteThreadRequest) String() string {
 func (*DeleteThreadRequest) ProtoMessage() {}
 
 func (x *DeleteThreadRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[23]
+	mi := &file_fandom_proto_msgTypes[23]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1364,7 +1364,7 @@ func (x *DeleteThreadRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteThreadRequest.ProtoReflect.Descriptor instead.
 func (*DeleteThreadRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{23}
+	return file_fandom_proto_rawDescGZIP(), []int{23}
 }
 
 func (x *DeleteThreadRequest) GetId() string {
@@ -1383,7 +1383,7 @@ type DeleteThreadResponse struct {
 
 func (x *DeleteThreadResponse) Reset() {
 	*x = DeleteThreadResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[24]
+	mi := &file_fandom_proto_msgTypes[24]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1395,7 +1395,7 @@ func (x *DeleteThreadResponse) String() string {
 func (*DeleteThreadResponse) ProtoMessage() {}
 
 func (x *DeleteThreadResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[24]
+	mi := &file_fandom_proto_msgTypes[24]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1408,7 +1408,7 @@ func (x *DeleteThreadResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteThreadResponse.ProtoReflect.Descriptor instead.
 func (*DeleteThreadResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{24}
+	return file_fandom_proto_rawDescGZIP(), []int{24}
 }
 
 func (x *DeleteThreadResponse) GetSuccess() bool {
@@ -1429,7 +1429,7 @@ type CreateMessageRequest struct {
 
 func (x *CreateMessageRequest) Reset() {
 	*x = CreateMessageRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[25]
+	mi := &file_fandom_proto_msgTypes[25]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1441,7 +1441,7 @@ func (x *CreateMessageRequest) String() string {
 func (*CreateMessageRequest) ProtoMessage() {}
 
 func (x *CreateMessageRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[25]
+	mi := &file_fandom_proto_msgTypes[25]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1454,7 +1454,7 @@ func (x *CreateMessageRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateMessageRequest.ProtoReflect.Descriptor instead.
 func (*CreateMessageRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{25}
+	return file_fandom_proto_rawDescGZIP(), []int{25}
 }
 
 func (x *CreateMessageRequest) GetThreadId() string {
@@ -1487,7 +1487,7 @@ type CreateMessageResponse struct {
 
 func (x *CreateMessageResponse) Reset() {
 	*x = CreateMessageResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[26]
+	mi := &file_fandom_proto_msgTypes[26]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1499,7 +1499,7 @@ func (x *CreateMessageResponse) String() string {
 func (*CreateMessageResponse) ProtoMessage() {}
 
 func (x *CreateMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[26]
+	mi := &file_fandom_proto_msgTypes[26]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1512,7 +1512,7 @@ func (x *CreateMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateMessageResponse.ProtoReflect.Descriptor instead.
 func (*CreateMessageResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{26}
+	return file_fandom_proto_rawDescGZIP(), []int{26}
 }
 
 func (x *CreateMessageResponse) GetMessage() *Message {
@@ -1531,7 +1531,7 @@ type GetMessageRequest struct {
 
 func (x *GetMessageRequest) Reset() {
 	*x = GetMessageRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[27]
+	mi := &file_fandom_proto_msgTypes[27]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1543,7 +1543,7 @@ func (x *GetMessageRequest) String() string {
 func (*GetMessageRequest) ProtoMessage() {}
 
 func (x *GetMessageRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[27]
+	mi := &file_fandom_proto_msgTypes[27]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1556,7 +1556,7 @@ func (x *GetMessageRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetMessageRequest.ProtoReflect.Descriptor instead.
 func (*GetMessageRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{27}
+	return file_fandom_proto_rawDescGZIP(), []int{27}
 }
 
 func (x *GetMessageRequest) GetId() string {
@@ -1575,7 +1575,7 @@ type GetMessageResponse struct {
 
 func (x *GetMessageResponse) Reset() {
 	*x = GetMessageResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[28]
+	mi := &file_fandom_proto_msgTypes[28]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1587,7 +1587,7 @@ func (x *GetMessageResponse) String() string {
 func (*GetMessageResponse) ProtoMessage() {}
 
 func (x *GetMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[28]
+	mi := &file_fandom_proto_msgTypes[28]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1600,7 +1600,7 @@ func (x *GetMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetMessageResponse.ProtoReflect.Descriptor instead.
 func (*GetMessageResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{28}
+	return file_fandom_proto_rawDescGZIP(), []int{28}
 }
 
 func (x *GetMessageResponse) GetMessage() *Message {
@@ -1621,7 +1621,7 @@ type ListMessagesRequest struct {
 
 func (x *ListMessagesRequest) Reset() {
 	*x = ListMessagesRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[29]
+	mi := &file_fandom_proto_msgTypes[29]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1633,7 +1633,7 @@ func (x *ListMessagesRequest) String() string {
 func (*ListMessagesRequest) ProtoMessage() {}
 
 func (x *ListMessagesRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[29]
+	mi := &file_fandom_proto_msgTypes[29]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1646,7 +1646,7 @@ func (x *ListMessagesRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListMessagesRequest.ProtoReflect.Descriptor instead.
 func (*ListMessagesRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{29}
+	return file_fandom_proto_rawDescGZIP(), []int{29}
 }
 
 func (x *ListMessagesRequest) GetThreadId() string {
@@ -1680,7 +1680,7 @@ type ListMessagesResponse struct {
 
 func (x *ListMessagesResponse) Reset() {
 	*x = ListMessagesResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[30]
+	mi := &file_fandom_proto_msgTypes[30]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1692,7 +1692,7 @@ func (x *ListMessagesResponse) String() string {
 func (*ListMessagesResponse) ProtoMessage() {}
 
 func (x *ListMessagesResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[30]
+	mi := &file_fandom_proto_msgTypes[30]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1705,7 +1705,7 @@ func (x *ListMessagesResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListMessagesResponse.ProtoReflect.Descriptor instead.
 func (*ListMessagesResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{30}
+	return file_fandom_proto_rawDescGZIP(), []int{30}
 }
 
 func (x *ListMessagesResponse) GetMessages() []*Message {
@@ -1731,7 +1731,7 @@ type DeleteMessageRequest struct {
 
 func (x *DeleteMessageRequest) Reset() {
 	*x = DeleteMessageRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[31]
+	mi := &file_fandom_proto_msgTypes[31]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1743,7 +1743,7 @@ func (x *DeleteMessageRequest) String() string {
 func (*DeleteMessageRequest) ProtoMessage() {}
 
 func (x *DeleteMessageRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[31]
+	mi := &file_fandom_proto_msgTypes[31]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1756,7 +1756,7 @@ func (x *DeleteMessageRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteMessageRequest.ProtoReflect.Descriptor instead.
 func (*DeleteMessageRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{31}
+	return file_fandom_proto_rawDescGZIP(), []int{31}
 }
 
 func (x *DeleteMessageRequest) GetId() string {
@@ -1775,7 +1775,7 @@ type DeleteMessageResponse struct {
 
 func (x *DeleteMessageResponse) Reset() {
 	*x = DeleteMessageResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[32]
+	mi := &file_fandom_proto_msgTypes[32]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1787,7 +1787,7 @@ func (x *DeleteMessageResponse) String() string {
 func (*DeleteMessageResponse) ProtoMessage() {}
 
 func (x *DeleteMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[32]
+	mi := &file_fandom_proto_msgTypes[32]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1800,7 +1800,7 @@ func (x *DeleteMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteMessageResponse.ProtoReflect.Descriptor instead.
 func (*DeleteMessageResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{32}
+	return file_fandom_proto_rawDescGZIP(), []int{32}
 }
 
 func (x *DeleteMessageResponse) GetSuccess() bool {
@@ -1822,7 +1822,7 @@ type CreateGroupRequest struct {
 
 func (x *CreateGroupRequest) Reset() {
 	*x = CreateGroupRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[33]
+	mi := &file_fandom_proto_msgTypes[33]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1834,7 +1834,7 @@ func (x *CreateGroupRequest) String() string {
 func (*CreateGroupRequest) ProtoMessage() {}
 
 func (x *CreateGroupRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[33]
+	mi := &file_fandom_proto_msgTypes[33]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1847,7 +1847,7 @@ func (x *CreateGroupRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateGroupRequest.ProtoReflect.Descriptor instead.
 func (*CreateGroupRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{33}
+	return file_fandom_proto_rawDescGZIP(), []int{33}
 }
 
 func (x *CreateGroupRequest) GetFandomId() string {
@@ -1887,7 +1887,7 @@ type CreateGroupResponse struct {
 
 func (x *CreateGroupResponse) Reset() {
 	*x = CreateGroupResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[34]
+	mi := &file_fandom_proto_msgTypes[34]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1899,7 +1899,7 @@ func (x *CreateGroupResponse) String() string {
 func (*CreateGroupResponse) ProtoMessage() {}
 
 func (x *CreateGroupResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[34]
+	mi := &file_fandom_proto_msgTypes[34]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1912,7 +1912,7 @@ func (x *CreateGroupResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateGroupResponse.ProtoReflect.Descriptor instead.
 func (*CreateGroupResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{34}
+	return file_fandom_proto_rawDescGZIP(), []int{34}
 }
 
 func (x *CreateGroupResponse) GetGroup() *Group {
@@ -1931,7 +1931,7 @@ type GetGroupRequest struct {
 
 func (x *GetGroupRequest) Reset() {
 	*x = GetGroupRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[35]
+	mi := &file_fandom_proto_msgTypes[35]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1943,7 +1943,7 @@ func (x *GetGroupRequest) String() string {
 func (*GetGroupRequest) ProtoMessage() {}
 
 func (x *GetGroupRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[35]
+	mi := &file_fandom_proto_msgTypes[35]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1956,7 +1956,7 @@ func (x *GetGroupRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetGroupRequest.ProtoReflect.Descriptor instead.
 func (*GetGroupRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{35}
+	return file_fandom_proto_rawDescGZIP(), []int{35}
 }
 
 func (x *GetGroupRequest) GetId() string {
@@ -1975,7 +1975,7 @@ type GetGroupResponse struct {
 
 func (x *GetGroupResponse) Reset() {
 	*x = GetGroupResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[36]
+	mi := &file_fandom_proto_msgTypes[36]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1987,7 +1987,7 @@ func (x *GetGroupResponse) String() string {
 func (*GetGroupResponse) ProtoMessage() {}
 
 func (x *GetGroupResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[36]
+	mi := &file_fandom_proto_msgTypes[36]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2000,7 +2000,7 @@ func (x *GetGroupResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetGroupResponse.ProtoReflect.Descriptor instead.
 func (*GetGroupResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{36}
+	return file_fandom_proto_rawDescGZIP(), []int{36}
 }
 
 func (x *GetGroupResponse) GetGroup() *Group {
@@ -2021,7 +2021,7 @@ type ListGroupsRequest struct {
 
 func (x *ListGroupsRequest) Reset() {
 	*x = ListGroupsRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[37]
+	mi := &file_fandom_proto_msgTypes[37]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2033,7 +2033,7 @@ func (x *ListGroupsRequest) String() string {
 func (*ListGroupsRequest) ProtoMessage() {}
 
 func (x *ListGroupsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[37]
+	mi := &file_fandom_proto_msgTypes[37]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2046,7 +2046,7 @@ func (x *ListGroupsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListGroupsRequest.ProtoReflect.Descriptor instead.
 func (*ListGroupsRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{37}
+	return file_fandom_proto_rawDescGZIP(), []int{37}
 }
 
 func (x *ListGroupsRequest) GetFandomId() string {
@@ -2080,7 +2080,7 @@ type ListGroupsResponse struct {
 
 func (x *ListGroupsResponse) Reset() {
 	*x = ListGroupsResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[38]
+	mi := &file_fandom_proto_msgTypes[38]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2092,7 +2092,7 @@ func (x *ListGroupsResponse) String() string {
 func (*ListGroupsResponse) ProtoMessage() {}
 
 func (x *ListGroupsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[38]
+	mi := &file_fandom_proto_msgTypes[38]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2105,7 +2105,7 @@ func (x *ListGroupsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListGroupsResponse.ProtoReflect.Descriptor instead.
 func (*ListGroupsResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{38}
+	return file_fandom_proto_rawDescGZIP(), []int{38}
 }
 
 func (x *ListGroupsResponse) GetGroups() []*Group {
@@ -2132,7 +2132,7 @@ type InviteToGroupRequest struct {
 
 func (x *InviteToGroupRequest) Reset() {
 	*x = InviteToGroupRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[39]
+	mi := &file_fandom_proto_msgTypes[39]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2144,7 +2144,7 @@ func (x *InviteToGroupRequest) String() string {
 func (*InviteToGroupRequest) ProtoMessage() {}
 
 func (x *InviteToGroupRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[39]
+	mi := &file_fandom_proto_msgTypes[39]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2157,7 +2157,7 @@ func (x *InviteToGroupRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InviteToGroupRequest.ProtoReflect.Descriptor instead.
 func (*InviteToGroupRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{39}
+	return file_fandom_proto_rawDescGZIP(), []int{39}
 }
 
 func (x *InviteToGroupRequest) GetGroupId() string {
@@ -2183,7 +2183,7 @@ type InviteToGroupResponse struct {
 
 func (x *InviteToGroupResponse) Reset() {
 	*x = InviteToGroupResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[40]
+	mi := &file_fandom_proto_msgTypes[40]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2195,7 +2195,7 @@ func (x *InviteToGroupResponse) String() string {
 func (*InviteToGroupResponse) ProtoMessage() {}
 
 func (x *InviteToGroupResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[40]
+	mi := &file_fandom_proto_msgTypes[40]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2208,7 +2208,7 @@ func (x *InviteToGroupResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InviteToGroupResponse.ProtoReflect.Descriptor instead.
 func (*InviteToGroupResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{40}
+	return file_fandom_proto_rawDescGZIP(), []int{40}
 }
 
 func (x *InviteToGroupResponse) GetSuccess() bool {
@@ -2229,7 +2229,7 @@ type JoinGroupRequest struct {
 
 func (x *JoinGroupRequest) Reset() {
 	*x = JoinGroupRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[41]
+	mi := &file_fandom_proto_msgTypes[41]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2241,7 +2241,7 @@ func (x *JoinGroupRequest) String() string {
 func (*JoinGroupRequest) ProtoMessage() {}
 
 func (x *JoinGroupRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[41]
+	mi := &file_fandom_proto_msgTypes[41]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2254,7 +2254,7 @@ func (x *JoinGroupRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use JoinGroupRequest.ProtoReflect.Descriptor instead.
 func (*JoinGroupRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{41}
+	return file_fandom_proto_rawDescGZIP(), []int{41}
 }
 
 func (x *JoinGroupRequest) GetGroupId() string {
@@ -2287,7 +2287,7 @@ type JoinGroupResponse struct {
 
 func (x *JoinGroupResponse) Reset() {
 	*x = JoinGroupResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[42]
+	mi := &file_fandom_proto_msgTypes[42]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2299,7 +2299,7 @@ func (x *JoinGroupResponse) String() string {
 func (*JoinGroupResponse) ProtoMessage() {}
 
 func (x *JoinGroupResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[42]
+	mi := &file_fandom_proto_msgTypes[42]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2312,7 +2312,7 @@ func (x *JoinGroupResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use JoinGroupResponse.ProtoReflect.Descriptor instead.
 func (*JoinGroupResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{42}
+	return file_fandom_proto_rawDescGZIP(), []int{42}
 }
 
 func (x *JoinGroupResponse) GetMember() *GroupMember {
@@ -2331,7 +2331,7 @@ type ListGroupMembersRequest struct {
 
 func (x *ListGroupMembersRequest) Reset() {
 	*x = ListGroupMembersRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[43]
+	mi := &file_fandom_proto_msgTypes[43]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2343,7 +2343,7 @@ func (x *ListGroupMembersRequest) String() string {
 func (*ListGroupMembersRequest) ProtoMessage() {}
 
 func (x *ListGroupMembersRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[43]
+	mi := &file_fandom_proto_msgTypes[43]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2356,7 +2356,7 @@ func (x *ListGroupMembersRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListGroupMembersRequest.ProtoReflect.Descriptor instead.
 func (*ListGroupMembersRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{43}
+	return file_fandom_proto_rawDescGZIP(), []int{43}
 }
 
 func (x *ListGroupMembersRequest) GetGroupId() string {
@@ -2375,7 +2375,7 @@ type ListGroupMembersResponse struct {
 
 func (x *ListGroupMembersResponse) Reset() {
 	*x = ListGroupMembersResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[44]
+	mi := &file_fandom_proto_msgTypes[44]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2387,7 +2387,7 @@ func (x *ListGroupMembersResponse) String() string {
 func (*ListGroupMembersResponse) ProtoMessage() {}
 
 func (x *ListGroupMembersResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[44]
+	mi := &file_fandom_proto_msgTypes[44]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2400,7 +2400,7 @@ func (x *ListGroupMembersResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListGroupMembersResponse.ProtoReflect.Descriptor instead.
 func (*ListGroupMembersResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{44}
+	return file_fandom_proto_rawDescGZIP(), []int{44}
 }
 
 func (x *ListGroupMembersResponse) GetMembers() []*GroupMember {
@@ -2420,7 +2420,7 @@ type RemoveGroupMemberRequest struct {
 
 func (x *RemoveGroupMemberRequest) Reset() {
 	*x = RemoveGroupMemberRequest{}
-	mi := &file_fandom_fandom_proto_msgTypes[45]
+	mi := &file_fandom_proto_msgTypes[45]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2432,7 +2432,7 @@ func (x *RemoveGroupMemberRequest) String() string {
 func (*RemoveGroupMemberRequest) ProtoMessage() {}
 
 func (x *RemoveGroupMemberRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[45]
+	mi := &file_fandom_proto_msgTypes[45]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2445,7 +2445,7 @@ func (x *RemoveGroupMemberRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RemoveGroupMemberRequest.ProtoReflect.Descriptor instead.
 func (*RemoveGroupMemberRequest) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{45}
+	return file_fandom_proto_rawDescGZIP(), []int{45}
 }
 
 func (x *RemoveGroupMemberRequest) GetGroupId() string {
@@ -2471,7 +2471,7 @@ type RemoveGroupMemberResponse struct {
 
 func (x *RemoveGroupMemberResponse) Reset() {
 	*x = RemoveGroupMemberResponse{}
-	mi := &file_fandom_fandom_proto_msgTypes[46]
+	mi := &file_fandom_proto_msgTypes[46]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2483,7 +2483,7 @@ func (x *RemoveGroupMemberResponse) String() string {
 func (*RemoveGroupMemberResponse) ProtoMessage() {}
 
 func (x *RemoveGroupMemberResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_fandom_fandom_proto_msgTypes[46]
+	mi := &file_fandom_proto_msgTypes[46]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2496,7 +2496,7 @@ func (x *RemoveGroupMemberResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RemoveGroupMemberResponse.ProtoReflect.Descriptor instead.
 func (*RemoveGroupMemberResponse) Descriptor() ([]byte, []int) {
-	return file_fandom_fandom_proto_rawDescGZIP(), []int{46}
+	return file_fandom_proto_rawDescGZIP(), []int{46}
 }
 
 func (x *RemoveGroupMemberResponse) GetSuccess() bool {
@@ -2506,11 +2506,11 @@ func (x *RemoveGroupMemberResponse) GetSuccess() bool {
 	return false
 }
 
-var File_fandom_fandom_proto protoreflect.FileDescriptor
+var File_fandom_proto protoreflect.FileDescriptor
 
-const file_fandom_fandom_proto_rawDesc = "" +
+const file_fandom_proto_rawDesc = "" +
 	"\n" +
-	"\x13fandom/fandom.proto\x12\x06fandom\x1a\x1fgoogle/protobuf/timestamp.proto\"\xdd\x01\n" +
+	"\ffandom.proto\x12\x06fandom\x1a\x1fgoogle/protobuf/timestamp.proto\"\xdd\x01\n" +
 	"\x06Fandom\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x12\n" +
 	"\x04name\x18\x02 \x01(\tR\x04name\x12 \n" +
@@ -2687,19 +2687,19 @@ const file_fandom_fandom_proto_rawDesc = "" +
 	"\x11RemoveGroupMember\x12 .fandom.RemoveGroupMemberRequest\x1a!.fandom.RemoveGroupMemberResponseB0Z.github.com/yourorg/fandom-service/proto/fandomb\x06proto3"
 
 var (
-	file_fandom_fandom_proto_rawDescOnce sync.Once
-	file_fandom_fandom_proto_rawDescData []byte
+	file_fandom_proto_rawDescOnce sync.Once
+	file_fandom_proto_rawDescData []byte
 )
 
-func file_fandom_fandom_proto_rawDescGZIP() []byte {
-	file_fandom_fandom_proto_rawDescOnce.Do(func() {
-		file_fandom_fandom_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fandom_fandom_proto_rawDesc), len(file_fandom_fandom_proto_rawDesc)))
+func file_fandom_proto_rawDescGZIP() []byte {
+	file_fandom_proto_rawDescOnce.Do(func() {
+		file_fandom_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fandom_proto_rawDesc), len(file_fandom_proto_rawDesc)))
 	})
-	return file_fandom_fandom_proto_rawDescData
+	return file_fandom_proto_rawDescData
 }
 
-var file_fandom_fandom_proto_msgTypes = make([]protoimpl.MessageInfo, 47)
-var file_fandom_fandom_proto_goTypes = []any{
+var file_fandom_proto_msgTypes = make([]protoimpl.MessageInfo, 47)
+var file_fandom_proto_goTypes = []any{
 	(*Fandom)(nil),                    // 0: fandom.Fandom
 	(*Thread)(nil),                    // 1: fandom.Thread
 	(*Message)(nil),                   // 2: fandom.Message
@@ -2749,7 +2749,7 @@ var file_fandom_fandom_proto_goTypes = []any{
 	(*RemoveGroupMemberResponse)(nil), // 46: fandom.RemoveGroupMemberResponse
 	(*timestamppb.Timestamp)(nil),     // 47: google.protobuf.Timestamp
 }
-var file_fandom_fandom_proto_depIdxs = []int32{
+var file_fandom_proto_depIdxs = []int32{
 	47, // 0: fandom.Fandom.created_at:type_name -> google.protobuf.Timestamp
 	47, // 1: fandom.Thread.created_at:type_name -> google.protobuf.Timestamp
 	47, // 2: fandom.Message.created_at:type_name -> google.protobuf.Timestamp
@@ -2820,26 +2820,26 @@ var file_fandom_fandom_proto_depIdxs = []int32{
 	0,  // [0:21] is the sub-list for field type_name
 }
 
-func init() { file_fandom_fandom_proto_init() }
-func file_fandom_fandom_proto_init() {
-	if File_fandom_fandom_proto != nil {
+func init() { file_fandom_proto_init() }
+func file_fandom_proto_init() {
+	if File_fandom_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fandom_fandom_proto_rawDesc), len(file_fandom_fandom_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fandom_proto_rawDesc), len(file_fandom_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   47,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_fandom_fandom_proto_goTypes,
-		DependencyIndexes: file_fandom_fandom_proto_depIdxs,
-		MessageInfos:      file_fandom_fandom_proto_msgTypes,
+		GoTypes:           file_fandom_proto_goTypes,
+		DependencyIndexes: file_fandom_proto_depIdxs,
+		MessageInfos:      file_fandom_proto_msgTypes,
 	}.Build()
-	File_fandom_fandom_proto = out.File
-	file_fandom_fandom_proto_goTypes = nil
-	file_fandom_fandom_proto_depIdxs = nil
+	File_fandom_proto = out.File
+	file_fandom_proto_goTypes = nil
+	file_fandom_proto_depIdxs = nil
 }

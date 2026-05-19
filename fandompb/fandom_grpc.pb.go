@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             v3.21.12
-// source: fandom/fandom.proto
+// source: fandom.proto
 
 package fandom
 
@@ -885,5 +885,5 @@ var FandomService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "fandom/fandom.proto",
+	Metadata: "fandom.proto",
 }
